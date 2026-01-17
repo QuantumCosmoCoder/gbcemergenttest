@@ -1,0 +1,201 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Gurgaon Bible Church",
+      "tone": "Calm, Trustworthy, Modern, Welcoming, Faith-Centered",
+      "archetype": "Organic & Earthy",
+      "key_message": "Following Jesus together"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Outfit, sans-serif",
+        "body": "Inter, sans-serif",
+        "accent": "Playfair Display, serif"
+      },
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "bold": 700
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+        "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold tracking-normal",
+        "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+        "body": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+      },
+      "imports": [
+        "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#335C67",
+          "foreground": "#FFFFFF",
+          "50": "#F0F7F8",
+          "100": "#D8EAEB",
+          "200": "#B5D6D9",
+          "300": "#8CBFC4",
+          "400": "#63A7AD",
+          "500": "#335C67",
+          "600": "#284851",
+          "700": "#1F373D",
+          "800": "#17282C",
+          "900": "#0F1A1D"
+        },
+        "secondary": {
+          "DEFAULT": "#FFF3E0",
+          "foreground": "#2C3E50"
+        },
+        "accent": {
+          "DEFAULT": "#E09F3E",
+          "foreground": "#FFFFFF"
+        },
+        "background": "#FFFCF8",
+        "foreground": "#2C3E50",
+        "muted": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#64748B"
+        },
+        "card": {
+          "DEFAULT": "#FFFFFF",
+          "foreground": "#2C3E50"
+        },
+        "border": "#E2E8F0"
+      },
+      "usage": {
+        "primary_action": "bg-primary text-primary-foreground hover:bg-primary/90",
+        "secondary_action": "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+        "outline_action": "border-2 border-primary text-primary hover:bg-primary hover:text-white",
+        "section_bg_light": "bg-[#FFFCF8]",
+        "section_bg_warm": "bg-[#FFF3E0]",
+        "section_bg_dark": "bg-[#335C67] text-white"
+      }
+    },
+    "layout": {
+      "spacing": {
+        "section_padding": "py-20 md:py-32",
+        "container_padding": "px-6 md:px-12 lg:px-24",
+        "element_gap": "gap-6 md:gap-12"
+      },
+      "container": {
+        "max_width": "max-w-7xl mx-auto"
+      },
+      "grid_strategies": {
+        "bento": "grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[minmax(200px,auto)]",
+        "feature_split": "grid grid-cols-1 lg:grid-cols-2 gap-12 items-center",
+        "cards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+      },
+      "border_radius": {
+        "default": "rounded-2xl",
+        "button": "rounded-full",
+        "card": "rounded-xl"
+      }
+    },
+    "components": {
+      "buttons": {
+        "base": "inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-11 px-8",
+        "variants": {
+          "default": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg shadow-primary/20",
+          "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground",
+          "ghost": "hover:bg-accent hover:text-accent-foreground",
+          "link": "text-primary underline-offset-4 hover:underline"
+        }
+      },
+      "cards": {
+        "base": "group relative overflow-hidden rounded-xl border bg-card text-card-foreground shadow-sm transition-all hover:shadow-md",
+        "interactive": "cursor-pointer hover:-translate-y-1 hover:shadow-xl transition-all duration-300"
+      },
+      "inputs": {
+        "base": "flex h-12 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": {
+        "soft": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+        "hover": "shadow-[0_8px_30px_rgb(0,0,0,0.12)]"
+      },
+      "glassmorphism": {
+        "header": "bg-white/80 backdrop-blur-md border-b border-white/20 supports-[backdrop-filter]:bg-white/60"
+      },
+      "textures": {
+        "noise": "bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20"
+      },
+      "animations": {
+        "fade_in_up": "animate-in fade-in slide-in-from-bottom-8 duration-700",
+        "hover_lift": "transition-transform duration-300 hover:-translate-y-1"
+      }
+    },
+    "assets": {
+      "images": {
+        "hero_main": {
+          "url": "https://images.unsplash.com/photo-1758599669009-5a9002c09487",
+          "alt": "Diverse community group outdoors",
+          "usage": "Homepage Hero Background"
+        },
+        "worship_bg": {
+          "url": "https://images.unsplash.com/photo-1653003956303-22a1e422a2ea",
+          "alt": "Worship service with hands raised",
+          "usage": "Sermons or Worship Section"
+        },
+        "community_connect": {
+          "url": "https://images.unsplash.com/photo-1753351056838-143bc3e4cf03",
+          "alt": "Friends laughing at coffee shop",
+          "usage": "Connect/Community Section"
+        },
+        "bible_study": {
+          "url": "https://images.unsplash.com/photo-1738937541345-4407f6fec8e1",
+          "alt": "Open bible with coffee",
+          "usage": "Ministries or Bible Study Section"
+        },
+        "location_context": {
+          "url": "https://images.unsplash.com/photo-1643194928486-f215bfb93fe7",
+          "alt": "Gurgaon city sunset",
+          "usage": "Footer or Visit Page Background"
+        },
+        "pastor_welcome": {
+          "url": "https://images.unsplash.com/photo-1560279800-8b23f487ce83",
+          "alt": "Pastor speaking",
+          "usage": "Welcome Section"
+        }
+      },
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px, rounded joins"
+      }
+    },
+    "accessibility": {
+      "rules": [
+        "Ensure 4.5:1 contrast ratio for normal text",
+        "Use focus-visible rings for keyboard navigation",
+        "All images must have alt text",
+        "Semantic HTML structure (h1 -> h2 -> h3)"
+      ]
+    },
+    "instructions_to_main_agent": {
+      "setup": [
+        "Install dependencies: npm install lucide-react framer-motion clsx tailwind-merge @radix-ui/react-slot",
+        "Update tailwind.config.js with the color palette provided above.",
+        "Add the Google Fonts import to index.css."
+      ],
+      "implementation_strategy": {
+        "general": "Build mobile-first. Use the 'layout.spacing' values strictly. Do not use default tight spacing.",
+        "header": "Create a sticky header that starts transparent and becomes glassmorphic on scroll.",
+        "hero": "Use full-screen height (min-h-[90vh]) for the homepage hero. Overlay text with a subtle gradient for readability.",
+        "cards": "Use the 'bento' grid strategy for the Ministries/Connect section. Make cards interactive with the 'hover_lift' animation.",
+        "forms": "Style all forms with the 'inputs.base' styles. Use a clean, single-column layout for forms on mobile, two-column on desktop.",
+        "admin": "Keep the admin interface clean but denser than the public site. Use a sidebar layout."
+      }
+    },
+    "universal_guidelines": [
+      "Do not use generic centered layouts everywhere. Use asymmetry.",
+      "Use 2-3x more spacing than feels comfortable.",
+      "Every interaction needs micro-animations.",
+      "Dark colors look good when used independently without gradients.",
+      "Create depth through layered design elements with z-index hierarchy."
+    ]
+  }
+}
